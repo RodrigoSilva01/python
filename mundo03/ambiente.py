@@ -1,8 +1,10 @@
-def contador(* num):
-    tam = len(num)
-    print(f'Recebi os valores {num} que são ao todo {tam} números')
+def dobra(lst):
+    pos = 0
+    while pos < len(lst):
+        lst[pos] = lst[pos] * 2
+        pos = pos + 1
 
 
-contador(2, 1, 7)
-contador(8, 0)
-contador(4, 4, 7, 6, 2)
+valores = [2, 7, 4, 2, 8, 1]
+dobra(valores)
+print(valores)
